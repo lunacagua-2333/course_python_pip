@@ -1,5 +1,4 @@
 import matplotlib.pyplot as plt 
-
     
 
 def population_by_year(data, country):
@@ -8,7 +7,8 @@ def population_by_year(data, country):
     fig , ax = plt.subplots()
     ax.bar(año, poblacion)
     ax.set_title( country , fontsize=14, fontweight='bold')
-    plt.savefig('population_by_year_chart.png')
+    if country not in 
+    plt.savefig(f'{country}.png')
     plt.show()
 
 
